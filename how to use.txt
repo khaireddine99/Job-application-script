@@ -1,0 +1,8 @@
+HOW TO USE
+
+1/ Install requirements:
+   pip install -r requirements.txt
+
+2/ Fill in your needed information in 'config.py'.
+
+3/ Run the main script 'main.py' or you can test applying to just one job first using 'apply.py'
